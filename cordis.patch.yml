@@ -1,0 +1,3 @@
+- insert:
+    - id: agent-panel
+      name: '@local/dsh-agent-panel'

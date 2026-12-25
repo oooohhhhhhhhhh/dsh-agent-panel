@@ -1,0 +1,42 @@
+{
+  "name": "@local/dsh-agent-panel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "模型可控的会话右侧栏面板：智能体通过 panel_render 工具决定是否显示以及显示什么结构化内容，面板状态随会话日志持久化。",
+  "main": "index.js",
+  "engines": {
+    "dsh": "^0.2.3-alpha.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-api-session-controller"
+      ]
+    }
+  }
+}

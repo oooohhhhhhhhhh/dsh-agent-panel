@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model panel",
+    "description": "Lets the agent show or hide a structured panel in the session's right sidebar with the panel_render tool. The agent supplies the content as text, headings, lists, tables, notes, progress, checklists, metrics, or code blocks. The panel is read-only, lives per session, and is rebuilt from the session log after reload."
+  }
+}
